@@ -14,6 +14,11 @@ export default function manifest() {
     categories: ["portfolio", "developer", "technology"],
     icons: [
       {
+        src: "/icon.svg",
+        sizes: "any",
+        type: "image/svg+xml",
+      },
+      {
         src: "/favicon.ico",
         sizes: "any",
         type: "image/x-icon",
