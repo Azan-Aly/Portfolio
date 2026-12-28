@@ -76,7 +76,7 @@ export default function CertificationsPage() {
               </div>
               <div className='p-6'>
                 <p className='text-sm font-medium text-blue-600 dark:text-blue-400'>{issuer}</p>
-                <h2 className='mt-2 text-xl leading-7 text-slate-900 dark:text-zinc-100 font-semibold transition-colors group-hover:text-blue-600 dark:group-hover:text-blue-400'>{title}</h2>
+                <h2 className='mt-2 text-xl leading-7 text-balance text-slate-900 dark:text-zinc-100 font-semibold transition-colors group-hover:text-blue-600 dark:group-hover:text-blue-400'>{title}</h2>
                 <p className='mt-3 text-sm text-slate-500 dark:text-zinc-400'>Completed {date}</p>
               </div>
             </article>
@@ -85,7 +85,7 @@ export default function CertificationsPage() {
 
         <section className='border-t border-slate-200 py-12 text-center dark:border-white/10'>
           <h2 className='text-2xl text-slate-900 dark:text-white font-semibold tracking-tight'>Looking for project experience?</h2>
-          <p className='mx-auto mt-3 max-w-xl text-slate-600 dark:text-zinc-300'>
+          <p className='mx-auto mt-3 max-w-lg text-pretty text-slate-600 dark:text-zinc-300'>
             Explore the work behind the skills or get in touch to discuss a web, API, or mobile project.
           </p>
           <div className='mt-6 flex flex-wrap justify-center gap-4'>
