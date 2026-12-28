@@ -1,0 +1,26 @@
+# Muhammad Azan Ali (Azan Ali Dev)
+
+> Full-Stack Developer based in Pakistan specializing in React, Next.js, Node.js, Express.js, MongoDB, MySQL, SQLite, TypeScript, and Electron desktop applications.
+
+- Canonical Portfolio: https://muhammadazanali.pages.dev/
+- Certifications: https://muhammadazanali.pages.dev/certifications
+- Email: work.azan.dev@gmail.com
+- GitHub: https://github.com/Azan-Aly
+- LinkedIn: https://www.linkedin.com/in/azanaly/
+
+## Core Expertise
+- Full-Stack Web Development (React, Next.js, Node.js, Express.js, MongoDB, MySQL)
+- Cross-Platform Mobile Apps (React Native)
+- API & Backend Engineering (RESTful APIs, GraphQL, JWT Authentication)
+- Offline-First Windows Desktop Applications (Electron, TypeScript, better-sqlite3, SQLite FTS5)
+
+## Featured Projects
+- [Music Streaming App](https://muhammadazanali.pages.dev/work/music-streaming-app): Full-stack music streaming platform built with React, Node.js, Express.js, MongoDB, and Tailwind CSS. Live: https://stream-music-beta.vercel.app/
+- [Sniply](https://muhammadazanali.pages.dev/work/sniply-site): URL shortener with custom aliases, expiration dates, analytics, and JWT authentication built with React, Node.js, Express.js, and MongoDB. Live: https://sniplyy.vercel.app/
+- [Tailor Management System](https://muhammadazanali.pages.dev/work/tailor-management): Offline-first bilingual (English/Urdu) Windows desktop register built with Electron, React, TypeScript, SQLite (better-sqlite3 + FTS5), Tailwind CSS, and Electron Vite for customer measurements, order slips, stitching notes, and A5 printing.
+- [Result Checker](https://muhammadazanali.pages.dev/work/result-checker): Real-time academic semester result and marksheet portal built with Next.js. Live: https://check-your-result.vercel.app/
+
+## Education & Credentials
+- BS Computer Science (2023–2027)
+- Google AI Essentials & Prompting Certificates (Google via Coursera)
+- Full-Stack Web Development, Node.js, MySQL, Docker & Kubernetes, and Data Structures & Algorithms (Udemy)

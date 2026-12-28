@@ -6,6 +6,6 @@ const vercelSiteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
 export const siteUrl =
   configuredSiteUrl && !configuredSiteUrl.includes("your-domain.example")
     ? configuredSiteUrl
-    : vercelSiteUrl || "http://localhost:3000";
+    : vercelSiteUrl || "https://muhammadazanali.pages.dev";
 
 export const cleanSiteUrl = siteUrl.replace(/\/$/, "");

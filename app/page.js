@@ -7,6 +7,7 @@ import Work from "./components/Work";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import { cleanSiteUrl } from "./site-url";
+import { workData } from "@/assets/assets";
 
 export default function Home() {
   const schemaData = {
@@ -16,14 +17,19 @@ export default function Home() {
         "@type": "Person",
         "@id": `${cleanSiteUrl}/#person`,
         name: "Muhammad Azan Ali",
-        alternateName: ["Azan Ali", "Azan Dev"],
+        alternateName: ["Azan Ali", "Azan Ali Dev", "azan ali dev", "Azan Dev"],
         url: cleanSiteUrl,
+        email: "mailto:work.azan.dev@gmail.com",
         jobTitle: "Full-Stack Developer",
         description:
-          "Pakistan-based full-stack developer specializing in React, Next.js, Node.js, Express, MongoDB, and AI-assisted web applications.",
+          "Muhammad Azan Ali (Azan Ali Dev) is a Pakistan-based full-stack developer specializing in React, Next.js, Node.js, Express, MongoDB, SQLite, and Electron desktop applications.",
         address: {
           "@type": "PostalAddress",
           addressCountry: "PK",
+        },
+        alumniOf: {
+          "@type": "CollegeOrUniversity",
+          name: "BS Computer Science (2023-2027)",
         },
         sameAs: [
           "https://github.com/Azan-Aly",
@@ -38,7 +44,9 @@ export default function Home() {
           "Node.js",
           "Express.js",
           "MongoDB",
-          "PostgreSQL",
+          "MySQL",
+          "SQLite",
+          "Electron",
           "React Native",
           "RESTful APIs",
           "GraphQL",
@@ -51,8 +59,9 @@ export default function Home() {
         "@type": "WebSite",
         "@id": `${cleanSiteUrl}/#website`,
         url: cleanSiteUrl,
-        name: "Muhammad Azan Ali Portfolio",
-        description: "Official portfolio of Muhammad Azan Ali, Full-Stack Developer based in Pakistan.",
+        name: "Muhammad Azan Ali (Azan Ali Dev) Portfolio",
+        alternateName: "Azan Ali Dev",
+        description: "Official portfolio of Muhammad Azan Ali (Azan Ali Dev), Full-Stack Developer based in Pakistan.",
         publisher: {
           "@id": `${cleanSiteUrl}/#person`,
         },
@@ -62,7 +71,7 @@ export default function Home() {
         "@type": "ProfilePage",
         "@id": `${cleanSiteUrl}/#webpage`,
         url: cleanSiteUrl,
-        name: "Muhammad Azan Ali | Full-Stack Developer in Pakistan",
+        name: "Muhammad Azan Ali (Azan Ali Dev) | Full-Stack Developer in Pakistan",
         isPartOf: {
           "@id": `${cleanSiteUrl}/#website`,
         },
@@ -72,6 +81,27 @@ export default function Home() {
         mainEntity: {
           "@id": `${cleanSiteUrl}/#person`,
         },
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${cleanSiteUrl}/#projects`,
+        name: "Projects & Deployments by Muhammad Azan Ali (Azan Ali Dev)",
+        itemListElement: workData.map((project, idx) => ({
+          "@type": "ListItem",
+          position: idx + 1,
+          item: {
+            "@type": "SoftwareApplication",
+            name: project.title,
+            description: project.longDescription,
+            applicationCategory: project.category || "WebApplication",
+            operatingSystem: project.status === "Desktop" ? "Windows" : "Web",
+            url: `${cleanSiteUrl}/work/${project.slug}`,
+            ...(project.projectUrl ? { sameAs: project.projectUrl } : {}),
+            author: {
+              "@id": `${cleanSiteUrl}/#person`,
+            },
+          },
+        })),
       },
     ],
   };

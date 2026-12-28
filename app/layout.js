@@ -12,28 +12,29 @@ const outfit = Outfit({
 export const metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Muhammad Azan Ali | Full-Stack Developer",
-    template: "%s | Muhammad Azan Ali",
+    default: "Muhammad Azan Ali (Azan Ali Dev) | Full-Stack Developer",
+    template: "%s | Muhammad Azan Ali (Azan Ali Dev)",
   },
   description:
-    "Muhammad Azan Ali is a Pakistan-based full-stack developer building scalable web applications with React, Next.js, Node.js, and MongoDB.",
+    "Official portfolio of Muhammad Azan Ali (Azan Ali Dev) — Full-Stack Developer in Pakistan building React, Next.js, Node.js, MongoDB, and Electron desktop applications.",
   applicationName: "Muhammad Azan Ali Portfolio",
   keywords: [
+    "Azan Ali Dev",
+    "azan ali dev",
     "Muhammad Azan Ali",
     "Azan Ali",
+    "Azan Dev",
     "Azandotdevpages",
-    "azan pages dev",
-    "software engineer Pakistan",
-    "software developer Pakistan",
+    "muhammadazanali.pages.dev",
     "full-stack developer Pakistan",
+    "software engineer Pakistan",
     "MERN stack developer",
-    "Next.js developer",
+    "Next.js developer Pakistan",
     "React developer",
     "Node.js developer",
-    "React Native developer",
-    "web application development",
+    "Electron desktop developer",
   ],
-  authors: [{ name: "Muhammad Azan Ali" }],
+  authors: [{ name: "Muhammad Azan Ali", url: siteUrl }],
   creator: "Muhammad Azan Ali",
   publisher: "Muhammad Azan Ali",
   alternates: siteUrl ? { canonical: "/" } : undefined,
@@ -41,17 +42,17 @@ export const metadata = {
     type: "website",
     locale: "en_PK",
     url: siteUrl || undefined,
-    siteName: "Muhammad Azan Ali Portfolio",
-    title: "Muhammad Azan Ali | Full-Stack Developer in Pakistan",
+    siteName: "Muhammad Azan Ali — Azan Ali Dev",
+    title: "Muhammad Azan Ali (Azan Ali Dev) | Full-Stack Developer",
     description:
-      "Explore the portfolio of Muhammad Azan Ali, a Pakistan-based full-stack developer specializing in React, Next.js, Node.js, and MongoDB.",
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Muhammad Azan Ali, full-stack developer" }],
+      "Portfolio of Muhammad Azan Ali (Azan Ali Dev): production web apps, backend APIs, and offline desktop software built with React, Next.js, Node.js, and Electron.",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, type: "image/png", alt: "Muhammad Azan Ali (Azan Ali Dev) — Full-Stack Developer Portfolio" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Muhammad Azan Ali | Full-Stack Developer in Pakistan",
+    title: "Muhammad Azan Ali (Azan Ali Dev) | Full-Stack Developer",
     description:
-      "Pakistan-based full-stack developer building scalable web applications with React, Next.js, Node.js, and MongoDB.",
+      "Full-Stack Developer in Pakistan building scalable React, Next.js, Node.js, and Electron applications.",
     images: ["/opengraph-image"],
   },
   robots: {
@@ -80,7 +81,9 @@ export default function RootLayout({ children }) {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Muhammad Azan Ali",
+    alternateName: ["Azan Ali", "Azan Ali Dev", "azan ali dev", "Azan Dev"],
     url: siteUrl,
+    email: "mailto:work.azan.dev@gmail.com",
     image: `${siteUrl}/opengraph-image`,
     sameAs: [
       "https://github.com/Azan-Aly",
@@ -93,7 +96,7 @@ export default function RootLayout({ children }) {
       "@type": "Organization",
       name: "Self-Employed"
     },
-    description: "Pakistan-based full-stack developer building scalable web applications with React, Next.js, Node.js, and MongoDB."
+    description: "Muhammad Azan Ali (Azan Ali Dev) is a Pakistan-based full-stack developer building web applications, APIs, and offline desktop software with React, Next.js, Node.js, MongoDB, and Electron."
   };
 
   return (
