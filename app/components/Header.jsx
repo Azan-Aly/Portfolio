@@ -6,23 +6,23 @@ const Header = () => {
   return (
     <div className="w-11/12 max-w-3xl text-center mx-auto min-h-[min(100dvh,52rem)] pt-22 pb-8 flex flex-col items-center justify-center gap-2 dark:text-white">
       <div className='justify-center items-center flex relative'>
-        <Image src={assets.profile} alt='Muhammad Azan Ali' priority placeholder='blur' width={144} height={144} className='rounded-full w-36 h-36 object-cover shadow-md' />
+        <Image src={assets.profile} alt='Muhammad Azan Ali' priority placeholder='blur' width={144} height={144} className='rounded-full w-36 h-36 object-cover shadow-md outline-1 -outline-offset-1 outline-black/10 dark:outline-white/10' />
         <Image src={assets.verify_badge} alt='Verified' width={32} height={32} className='absolute bottom-0 right-2 w-8 h-auto' />
       </div>
-      <h2 className='flex items-center justify-center gap-2 text-xl md:text-2xl mb-1.5 font-Ovo dark:text-white'>
+      <p className='flex items-center justify-center gap-2 text-xl md:text-2xl mb-1.5 dark:text-white'>
         Hi! I&apos;m Muhammad Azan Ali
         <Image src={assets.hand_icon} alt='' className='w-6 h-auto' />
-      </h2>
+      </p>
 
-      <h1 className='text-3xl sm:text-6xl lg:text-[66px] font-Ovo dark:text-white'>
+      <h1 className='text-3xl sm:text-6xl lg:text-[66px] font-semibold tracking-tight leading-[1.08] text-balance dark:text-white'>
         Full Stack Developer based in Pakistan.
       </h1>
 
-      <p className='max-w-3xl mx-auto font-Ovo text-slate-700 dark:text-slate-300'>I am a MERN & Full-Stack Developer from Pakistan, with hands-on experience building scalable web apps using React.js, Node.js, and Next.js — currently exploring AI-assisted development, agents and automation.</p>
+      <p className='max-w-xl mx-auto text-slate-600 dark:text-zinc-300'>I am a MERN &amp; Full-Stack Developer from Pakistan, with hands-on experience building scalable web apps using React.js, Node.js, and Next.js — currently exploring AI-assisted development, agents and automation.</p>
       {/* buttons */}
       <div className='flex flex-col sm:flex-row gap-4 items-center justify-center mt-4'>
-        <Link href="#contact" className='px-10 py-2 border border-white rounded-full bg-black text-white flex items-center gap-2 transition-transform hover:scale-105 active:scale-95 dark:bg-white dark:text-[#11001F]'>contact me <svg className='w-5 h-5' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='2' strokeLinecap='round' strokeLinejoin='round'><line x1='5' y1='12' x2='19' y2='12'/><polyline points='12 5 19 12 12 19'/></svg> </Link>
-        <Link href="/myResume.pdf" download className='px-10 py-2 border rounded-full border-gray-500 flex items-center gap-2 text-slate-800 transition-transform hover:scale-105 active:scale-95 dark:border-slate-600 dark:text-slate-100' >my resume <svg className='w-5 h-5' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='2' strokeLinecap='round' strokeLinejoin='round'><path d='M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4'/><polyline points='7 10 12 15 17 10'/><line x1='12' y1='15' x2='12' y2='3'/></svg> </Link>
+        <Link href="#contact" className='ps-10 pe-9.5 py-2 border border-transparent rounded-full bg-slate-900 text-white flex items-center gap-2 transition-transform hover:scale-105 active:scale-95 dark:bg-white dark:text-[#09090b]'>contact me <svg className='w-5 h-5' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='1.5' strokeLinecap='round' strokeLinejoin='round' aria-hidden='true'><line x1='5' y1='12' x2='19' y2='12' vectorEffect='non-scaling-stroke' /><polyline points='12 5 19 12 12 19' vectorEffect='non-scaling-stroke' /></svg> </Link>
+        <Link href="/myResume.pdf" download className='ps-10 pe-9.5 py-2 border rounded-full border-slate-300 flex items-center gap-2 text-slate-800 transition-transform hover:scale-105 active:scale-95 dark:border-white/20 dark:text-zinc-100' >my resume <svg className='w-5 h-5' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='1.5' strokeLinecap='round' strokeLinejoin='round' aria-hidden='true'><path d='M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4' vectorEffect='non-scaling-stroke' /><polyline points='7 10 12 15 17 10' vectorEffect='non-scaling-stroke' /><line x1='12' y1='15' x2='12' y2='3' vectorEffect='non-scaling-stroke' /></svg> </Link>
       </div>
 
       {/* svgs */}
@@ -38,9 +38,6 @@ const Header = () => {
         </Link>
         <Link href='https://www.instagram.com/mr.azan_aly' target='_blank' rel='noopener noreferrer' aria-label='Instagram' className='text-gray-600 hover:text-[#E1306C] active:text-[#E1306C] hover:scale-110 active:scale-110 transition-transform dark:text-slate-300 dark:hover:text-[#ff8ab5] dark:active:text-[#ff8ab5]'>
           <svg viewBox='0 0 24 24' className='w-8 h-8 fill-current' aria-hidden='true'><path d='M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.22.41.5.18.92.45 1.32.85.4.4.67.82.85 1.32.16.42.36 1.05.41 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.22a3.7 3.7 0 0 1-.85 1.32 3.7 3.7 0 0 1-1.32.85c-.42.16-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.22-.41a3.7 3.7 0 0 1-1.32-.85 3.7 3.7 0 0 1-.85-1.32c-.16-.42-.36-1.05-.41-2.22C2.17 15.46 2.16 15.08 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.22.18-.5.45-.92.85-1.32.4-.4.82-.67 1.32-.85.42-.16 1.05-.36 2.22-.41C8.42 2.17 8.8 2.16 12 2.16Zm0-2.16C8.75 0 8.33.01 7.05.07 5.78.13 4.9.33 4.13.63a5.9 5.9 0 0 0-2.14 1.4A5.9 5.9 0 0 0 .59 4.17C.29 4.94.09 5.82.03 7.09.01 8.37 0 8.79 0 12s.01 3.63.07 4.91c.06 1.27.26 2.15.56 2.92a5.9 5.9 0 0 0 1.4 2.14 5.9 5.9 0 0 0 2.14 1.4c.77.3 1.65.5 2.92.56 1.28.06 1.7.07 4.91.07s3.63-.01 4.91-.07c1.27-.06 2.15-.26 2.92-.56a5.9 5.9 0 0 0 2.14-1.4 5.9 5.9 0 0 0 1.4-2.14c.3-.77.5-1.65.56-2.92.06-1.28.07-1.7.07-4.91s-.01-3.63-.07-4.91c-.06-1.27-.26-2.15-.56-2.92a5.9 5.9 0 0 0-1.4-2.14A5.9 5.9 0 0 0 19.87.63c-.77-.3-1.65-.5-2.92-.56C15.67.01 15.25 0 12 0Zm0 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84Zm0 10.16A4 4 0 1 1 12 8a4 4 0 0 1 0 8Zm7.85-10.41a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0Z' /></svg>
-        </Link>
-        <Link href='https://youtube.com' target='_blank' rel='noopener noreferrer' aria-label='YouTube' className='text-gray-600 hover:text-[#FF0000] active:text-[#FF0000] hover:scale-110 active:scale-110 transition-transform dark:text-slate-300 dark:hover:text-[#ff4f4f] dark:active:text-[#ff4f4f]'>
-          <svg viewBox='0 0 24 24' className='w-8 h-8 fill-current' aria-hidden='true'><path d='M23.5 6.19a3.01 3.01 0 0 0-2.12-2.13C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.01 3.01 0 0 0 .5 6.19 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.81 3.01 3.01 0 0 0 2.12 2.13c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.01 3.01 0 0 0 2.12-2.13A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.81ZM9.55 15.5v-7L15.82 12l-6.27 3.5Z' /></svg>
         </Link>
       </div>
     </div>

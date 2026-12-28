@@ -6,7 +6,7 @@ const TechStack = () => {
     return (
         <div className='w-11/12 max-w-6xl mx-auto py-16 text-center flex flex-col items-center justify-center gap-12 dark:text-white'>
             <div className='w-full'>
-                <h3 className='mt-0 mb-24 text-gray-700 dark:text-slate-100 font-Ovo text-4xl sm:text-5xl'>My Tech Stack</h3>
+                <h3 className='mt-0 mb-24 text-slate-900 dark:text-white text-4xl sm:text-5xl font-semibold tracking-tight'>My Tech Stack</h3>
 
                 <ul className='flex flex-wrap items-center justify-center gap-6 sm:gap-10'>
                     {techstackData.map((tool, index) => (
@@ -26,7 +26,7 @@ const TechStack = () => {
 
             <div className='w-full'>
 
-                <h3 className='mt-10 mb-24 text-gray-700 dark:text-slate-100 font-Ovo text-4xl sm:text-5xl'>Tools I use</h3>
+                <h3 className='mt-10 mb-24 text-slate-900 dark:text-white text-4xl sm:text-5xl font-semibold tracking-tight'>Tools I use</h3>
 
                 <ul className='flex flex-wrap items-center justify-center gap-6 sm:gap-10'>
                     {toolsData.map((tool, index) => (

@@ -1,14 +1,12 @@
-import { Outfit, Ovo } from "next/font/google";
+import { Outfit } from "next/font/google";
 import "./globals.css";
 import { siteUrl } from "./site-url";
 import Script from "next/script";
 
 const outfit = Outfit({
-  subsets: ["latin"], weight: ["400", "500", "600", "700"]
-});
-
-const ovo = Ovo({
-  subsets: ["latin"], weight: ["400"]
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-outfit",
 });
 
 export const metadata = {
@@ -101,7 +99,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en" suppressHydrationWarning
-      className={`${outfit.className} ${ovo.className} h-full antialiased overflow-x-hidden leading-8 scroll-smooth`}
+      className={`${outfit.variable} h-full antialiased overflow-x-hidden leading-8 scroll-smooth`}
     >
       <head>
         <script
@@ -109,7 +107,7 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body id="top" className="min-h-full flex flex-col dark:bg-[#11001F] dark:text-white">
+      <body id="top" className="min-h-full flex flex-col bg-white text-slate-900 dark:bg-[#09090b] dark:text-zinc-100">
         <Script id="theme-initializer" strategy="beforeInteractive">
           {`
             (function() {

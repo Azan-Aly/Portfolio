@@ -49,6 +49,7 @@ import sniplytwo from "./sniplytwo.png";
 import sniplythree from "./sniplythree.png";
 import sniplyfour from "./sniplyfour.png";
 import sniplyfive from "./sniplyfive.png";
+import chieftailor from "./chief-tailors-register.png";
 import nodejsCertificate from './nodejs-udemy-certificate-azan.jpg';
 import agenticAiCertificate from './udemy-agenticai-certificate-azan.jpg';
 import dockerCertificate from './udemy-docker-certificate-azan.jpg';
@@ -108,6 +109,9 @@ export const workData = [
     {
         slug: 'music-streaming-app',
         title: 'Music Streaming App',
+        category: 'Full-Stack App',
+        status: 'Live',
+        cardTags: ['React', 'Node.js', 'Express.js', 'MongoDB'],
         description: 'Music Streaming App.',
         longDescription: 'A modern music streaming platform with a sleek interface, personalized playlists, and seamless audio playback across devices.',
         techStack: ['React', 'Node.js', 'Tailwind CSS', 'Express.js', 'MongoDB'],
@@ -117,19 +121,11 @@ export const workData = [
         screenshots: [musicone, musictwo, musicthree, musicfour, musicfive],
     },
     {
-        slug: 'result-checker',
-        title: 'Result Checker',
-        description: 'Result Checker.',
-        longDescription: 'A simple and efficient web application for students to view their academic results in real-time.',
-        techStack: ['Next.js'],
-        features: ['Resut UI', 'Transcript of Result', 'Positon Holder', 'Analytics of result', 'Mobile-first UI', 'Fast data retrieval'],
-        projectUrl: 'https://check-your-result.vercel.app/',
-        bgImage: resultthree,
-        screenshots: [resultone, resulttwo, resultthree, resultfour, resultfive],
-    },
-    {
         slug: 'sniply-site',
         title: 'Sniply',
+        category: 'Full-Stack & Auth',
+        status: 'Live',
+        cardTags: ['React', 'Node.js', 'MongoDB', 'JWT Auth'],
         description: 'URL Shortener.',
         longDescription: 'A URL shortening service that allows users to create short, shareable links with customizable call-to-action overlays for enhanced engagement.',
         techStack: ['JavaScript', 'React', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS', 'JWT Authentication'],
@@ -138,17 +134,43 @@ export const workData = [
         bgImage: sniplyone,
         screenshots: [sniplyone, sniplytwo, sniplythree, sniplyfour, sniplyfive],
     },
-    // {
-    //     slug: 'ui-ux-designing',
-    //     title: 'UI/UX designing',
-    //     description: 'UI/UX Design',
-    //     longDescription: 'A complete interface design direction built around visual hierarchy, consistent components, and frictionless user journeys.',
-    //     techStack: ['Figma', 'Prototyping', 'Design systems'],
-    //     features: ['User flow mapping', 'High-fidelity screens', 'Component guidelines'],
-    //     projectUrl: 'https://github.com/Azan-Aly',
-    //     bgImage: work4,
-    //     screenshots: [work4],
-    // },
+    {
+        slug: 'tailor-management',
+        title: 'Tailor Management System',
+        category: 'Desktop Application',
+        status: 'Desktop App',
+        cardTags: ['Electron', 'React', 'TypeScript', 'SQLite'],
+        description: 'Offline-first tailoring register.',
+        longDescription: 'An offline-first bilingual (English/Urdu) Windows desktop register built for a tailoring business to manage customer measurements, order slips, stitching notes, and A5 printing without relying on an internet connection.',
+        techStack: ['Electron', 'React', 'TypeScript', 'SQLite (better-sqlite3)', 'SQLite FTS5', 'Tailwind CSS', 'Electron Vite'],
+        features: [
+            'Bilingual English & Urdu UI with quick-add stitching note tags',
+            'Instant full-text search by slip number, phone, or customer name (SQLite FTS5)',
+            'Customer measurements, order slips, and billing balance tracking',
+            'Print Preview, A5 Save & Print, and PDF export',
+            'Keyboard shortcuts (Ctrl+K, Ctrl+N, Ctrl+S, Ctrl+P)',
+            'Custom shop header settings with register backup & restore',
+        ],
+        projectUrl: '',
+        bgImage: chieftailor,
+        screenshots: [chieftailor],
+    },
+    {
+        slug: 'result-checker',
+        title: 'Result Checker',
+        category: 'Web Application',
+        status: 'Live',
+        cardTags: ['Next.js', 'Result UI', 'Transcripts', 'Analytics'],
+        description: 'Result Checker.',
+        longDescription: 'A simple and efficient web application for students to view their academic results in real-time.',
+        techStack: ['Next.js'],
+        features: ['Resut UI', 'Transcript of Result', 'Positon Holder', 'Analytics of result', 'Mobile-first UI', 'Fast data retrieval'],
+        projectUrl: 'https://check-your-result.vercel.app/',
+        bgImage: resultthree,
+        screenshots: [resultone, resulttwo, resultthree, resultfour, resultfive],
+    },
+    
+  
 ]
 
 export const certificateData = [

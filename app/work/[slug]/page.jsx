@@ -56,7 +56,7 @@ export default async function ProjectDetails({ params }) {
     name: title,
     description: longDescription,
     programmingLanguage: techStack,
-    codeRepository: projectUrl,
+    ...(projectUrl ? { codeRepository: projectUrl } : {}),
     author: {
       "@type": "Person",
       name: "Muhammad Azan Ali",
@@ -72,55 +72,55 @@ export default async function ProjectDetails({ params }) {
           __html: JSON.stringify(projectSchema).replace(/</g, "\\u003c"),
         }}
       />
-      <main className='min-h-screen bg-white px-6 py-10 text-slate-800 transition-colors duration-300 dark:bg-[#11001F] dark:text-slate-100 md:px-12 lg:px-20'>
+      <main className='min-h-screen bg-white px-6 py-10 text-slate-800 transition-colors duration-300 dark:bg-[#09090b] dark:text-zinc-100 md:px-12 lg:px-20'>
       <div className='mx-auto max-w-6xl'>
-        <Link href='/#work' className='inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-violet-600 transition hover:text-fuchsia-600 active:text-fuchsia-600 dark:text-violet-400 dark:hover:text-fuchsia-300 dark:active:text-fuchsia-300'>
+        <Link href='/#work' className='inline-flex items-center gap-2 text-sm font-medium text-blue-600 transition-colors hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300'>
           <span aria-hidden='true'>←</span> Back to work
         </Link>
 
         <section className='mt-12 grid gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:items-end'>
           <div>
-            <p className='mb-4 font-mono text-xs uppercase tracking-[0.28em] text-fuchsia-500 dark:text-fuchsia-400'>{description}</p>
-            <h1 className='max-w-3xl font-Ovo text-5xl font-bold leading-tight text-slate-900 dark:text-white md:text-7xl'>{title}</h1>
-            <p className='mt-6 max-w-2xl font-mono text-sm leading-7 text-slate-600 dark:text-slate-300'>{longDescription}</p>
-            <a href={projectUrl} target='_blank' rel='noopener noreferrer' className='mt-8 inline-flex items-center gap-3 rounded-full border border-violet-300 bg-violet-50 px-6 py-3 font-mono text-xs uppercase tracking-[0.18em] text-violet-700 transition hover:border-violet-500 active:border-violet-500 hover:bg-violet-100 active:bg-violet-100 dark:border-violet-500/40 dark:bg-[#1b0a2e]/70 dark:text-violet-200 dark:hover:bg-[#25103d] dark:active:bg-[#25103d]'>
-              Open live project <span className='text-base'>↗</span>
-            </a>
+            <p className='mb-3 text-sm font-medium text-slate-500 dark:text-zinc-400'>{description}</p>
+            <h1 className='max-w-3xl text-4xl font-bold leading-tight tracking-tight text-slate-900 dark:text-white md:text-6xl'>{title}</h1>
+            <p className='mt-6 max-w-2xl text-base leading-7 text-slate-600 dark:text-zinc-300'>{longDescription}</p>
+            {projectUrl && (
+              <a href={projectUrl} target='_blank' rel='noopener noreferrer' className='mt-8 inline-flex items-center gap-2 rounded-full bg-slate-900 px-6 py-3 text-sm font-medium text-white transition hover:bg-slate-800 dark:bg-white dark:text-[#09090b] dark:hover:bg-zinc-200'>
+                Open live project <span aria-hidden='true'>↗</span>
+              </a>
+            )}
           </div>
 
-          <div className='relative min-h-72 overflow-hidden rounded-3xl border border-violet-200 bg-violet-50 shadow-[0_16px_50px_rgba(139,92,246,0.12)] dark:border-violet-500/20 dark:bg-[#160d27]'>
-            <Image src={screenshots[0]} alt={`${title} preview`} fill priority placeholder='blur' sizes='(max-width: 1024px) 100vw, 45vw' className='object-cover' />
-            <div className='absolute inset-0 bg-linear-to-t from-white/35 to-transparent dark:from-[#11001F]/60' />
+          <div className='relative aspect-16/10 overflow-hidden rounded-3xl border border-transparent bg-slate-100 shadow-border dark:bg-[#141417]'>
+            <Image src={screenshots[0]} alt={`${title} preview`} fill priority placeholder='blur' sizes='(max-width: 1024px) 100vw, 45vw' className='object-cover object-top outline-1 -outline-offset-1 outline-black/10 dark:outline-white/10' />
           </div>
         </section>
 
-        <section className='mt-20 grid gap-10 border-t border-violet-100 pt-10 dark:border-slate-800 md:grid-cols-2'>
+        <section className='mt-20 grid gap-10 border-t border-slate-200 pt-10 dark:border-white/10 md:grid-cols-2'>
           <div>
-            <p className='font-mono text-xs uppercase tracking-[0.25em] text-violet-500 dark:text-violet-400'>Technology</p>
-            <div className='mt-5 flex flex-wrap gap-3'>
-              {techStack.map((technology) => <span key={technology} className='rounded-full border border-cyan-200 bg-cyan-50 px-4 py-2 font-mono text-xs text-cyan-700 dark:border-cyan-400/30 dark:bg-cyan-500/10 dark:text-cyan-200'>{technology}</span>)}
+            <h2 className='text-sm font-semibold text-slate-900 dark:text-white'>Technology</h2>
+            <div className='mt-5 flex flex-wrap gap-2.5'>
+              {techStack.map((technology) => <span key={technology} className='rounded-md border border-transparent bg-slate-100 px-3 py-1.5 text-xs font-medium text-slate-700 ring-1 ring-inset ring-slate-200/70 dark:bg-white/5 dark:text-zinc-200 dark:ring-white/10'>{technology}</span>)}
             </div>
           </div>
           <div>
-            <p className='font-mono text-xs uppercase tracking-[0.25em] text-violet-500 dark:text-violet-400'>Highlights</p>
-            <ul className='mt-5 space-y-3 font-mono text-sm text-slate-600 dark:text-slate-300'>
-              {features.map((feature) => <li key={feature} className='flex gap-3'><span className='text-fuchsia-500 dark:text-fuchsia-400'>+</span>{feature}</li>)}
+            <h2 className='text-sm font-semibold text-slate-900 dark:text-white'>Highlights</h2>
+            <ul className='mt-5 space-y-3 text-sm leading-6 text-slate-600 dark:text-zinc-300'>
+              {features.map((feature) => <li key={feature} className='flex gap-3'><span className='font-semibold text-blue-600 dark:text-blue-400' aria-hidden='true'>•</span>{feature}</li>)}
             </ul>
           </div>
         </section>
 
-        <section className='mt-20'>
+        <section className='mt-20 pb-8'>
           <div className='flex items-end justify-between gap-4'>
             <div>
-              <p className='font-mono text-xs uppercase tracking-[0.25em] text-violet-500 dark:text-violet-400'>Visual archive</p>
-              <h2 className='mt-3 font-Ovo text-3xl font-bold text-slate-900 dark:text-white md:text-4xl'>Project screenshots</h2>
+              <h2 className='text-3xl font-bold tracking-tight text-slate-900 dark:text-white md:text-4xl'>Project screenshots</h2>
             </div>
-            <span className='font-mono text-xs text-slate-400 dark:text-slate-500'>{screenshots.length.toString().padStart(2, '0')} views</span>
+            <span className='tabular-nums text-xs font-medium text-slate-500 dark:text-zinc-400'>{screenshots.length.toString().padStart(2, '0')} views</span>
           </div>
           <div className='mt-8 grid gap-5 md:grid-cols-2'>
             {screenshots.map((screenshot, index) => (
-              <div key={screenshot.src || index} className='relative aspect-16/10 overflow-hidden rounded-2xl border border-violet-100 bg-slate-50 dark:border-violet-500/20 dark:bg-[#160d27]'>
-                <Image src={screenshot} alt={`${title} screenshot ${index + 1}`} fill placeholder='blur' sizes='(max-width: 768px) 100vw, 50vw' className='object-cover' />
+              <div key={screenshot.src || index} className='relative aspect-16/10 overflow-hidden rounded-2xl border border-transparent bg-slate-100 shadow-border dark:bg-[#141417]'>
+                <Image src={screenshot} alt={`${title} screenshot ${index + 1}`} fill placeholder='blur' sizes='(max-width: 768px) 100vw, 50vw' className='object-cover object-top outline-1 -outline-offset-1 outline-black/10 dark:outline-white/10' />
               </div>
             ))}
           </div>

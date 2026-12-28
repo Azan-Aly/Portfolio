@@ -8,8 +8,8 @@ export default function manifest() {
       "Portfolio of Muhammad Azan Ali, a Pakistan-based full-stack developer specializing in React, Next.js, Node.js, and MongoDB.",
     start_url: "/",
     display: "standalone",
-    background_color: "#11001F",
-    theme_color: "#11001F",
+    background_color: "#09090b",
+    theme_color: "#09090b",
     orientation: "portrait",
     categories: ["portfolio", "developer", "technology"],
     icons: [

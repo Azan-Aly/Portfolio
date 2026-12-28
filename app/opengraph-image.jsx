@@ -24,7 +24,7 @@ export default function OpenGraphImage() {
           width: "100%",
         }}
       >
-        <div style={{ color: "#c026d3", display: "flex", fontSize: 28 }}>
+        <div style={{ color: "#2563eb", display: "flex", fontSize: 28 }}>
           PORTFOLIO
         </div>
         <div
