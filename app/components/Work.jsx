@@ -46,7 +46,7 @@ const Work = () => {
                 className='group flex flex-col overflow-hidden rounded-[22px] border border-transparent bg-white shadow-border transition-all duration-300 hover:-translate-y-1 hover:shadow-border-hover dark:bg-[#141417]'
               >
                 <div className='relative aspect-16/9 w-full overflow-hidden border-b border-slate-100 bg-slate-100 dark:border-white/10 dark:bg-[#1b1b20]'>
-                  <Link href={`/work/${slug}`} aria-label={`View details for ${title}`} className='block h-full w-full'>
+                  <Link href={`/work/${slug}`} aria-label={`View details for ${title}`} className='relative block h-full w-full'>
                     <Image
                       src={bgImage}
                       alt={title}

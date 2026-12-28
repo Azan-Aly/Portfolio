@@ -98,7 +98,7 @@ export default function RootLayout({ children }) {
 
   return (
     <html
-      lang="en" suppressHydrationWarning
+      lang="en" suppressHydrationWarning data-scroll-behavior="smooth"
       className={`${outfit.variable} h-full antialiased overflow-x-hidden leading-8 scroll-smooth`}
     >
       <head>
