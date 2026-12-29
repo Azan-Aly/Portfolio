@@ -4,8 +4,6 @@ import hand_icon from './hand-icon.png';
 import verify_badge from './verifybadge.png'
 import header_bg_color from './header-bg-color.png';
 import header_bg_color_two from './header-bg-color-two.png';
-import web from './web.png';
-import app from './app.png';
 import backend from './backend.png';
 import frontend from './frontend.png';
 import circularText from "./circular-text.png";
@@ -97,8 +95,6 @@ export const assets = {
     header_bg_color,
     header_bg_color_two,
     verify_badge,
-    web,
-    app,
     backend,
     frontend,
     circularText,
@@ -261,25 +257,21 @@ export const certificateData = [
 // ]
 export const serviceData = [
     {
-        icon: assets.web,
         title: 'Full Stack Web Development',
         description: 'End-to-end web applications built with modern architectures using React, Node.js, and clean code principles.',
         link: '#contact'
     },
     {
-        icon: assets.app,
         title: 'Cross-Platform Mobile Apps',
         description: 'Developing smooth, native-like iOS and Android mobile applications using React Native.',
         link: '#contact'
     },
     {
-        icon: assets.backend,
         title: 'API & Backend Engineering',
         description: 'Designing scalable RESTful & GraphQL APIs with Express.js, Node.js, secure authentication, and microservices.',
         link: '#contact'
     },
     {
-        icon: assets.frontend,
         title: 'Frontend & UI Engineering',
         description: 'Building responsive, high-performance, and accessible user interfaces with React, Next.js, and modern CSS frameworks.',
         link: '#contact'
