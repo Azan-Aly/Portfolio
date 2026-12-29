@@ -12,7 +12,7 @@ const Footer = () => {
                     <svg className='h-[1em] w-[1em]' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='1.5' strokeLinecap='round' strokeLinejoin='round' aria-hidden='true'><rect x='2' y='4' width='20' height='16' rx='2' vectorEffect='non-scaling-stroke' /><path d='m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7' vectorEffect='non-scaling-stroke' /></svg>
                     work.azan.dev@gmail.com
                 </Link>
-                <Link href='/certifications' className='mb-6 py-3.5 px-10 w-max flex items-center justify-between gap-3 bg-linear-to-r from-violet-600 via-fuchsia-600 to-pink-600 hover:from-violet-500 active:from-violet-500 hover:to-pink-500 active:to-pink-500 shadow-sm text-white font-medium rounded-full cursor-pointer mx-auto transition-all duration-300 hover:scale-105 active:scale-95'>
+                <Link href='/certifications' className='mb-6 py-3.5 px-10 w-max flex items-center justify-between gap-3 bg-linear-to-r from-blue-600 via-sky-500 to-cyan-500 hover:from-blue-500 active:from-blue-500 hover:to-cyan-400 active:to-cyan-400 shadow-sm text-white font-medium rounded-full cursor-pointer mx-auto transition-all duration-300 hover:scale-105 active:scale-95'>
                     My Certifications
                 </Link>
             </div>

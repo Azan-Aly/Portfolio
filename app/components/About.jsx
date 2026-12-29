@@ -16,9 +16,44 @@ const About = () => {
             <p className="text-center mb-2 text-lg text-slate-600 dark:text-zinc-400">Introduction</p>
             <h2 className="text-center text-5xl font-semibold tracking-tight dark:text-white">About me</h2>
 
-            <div className='flex w-full flex-col lg:flex-row items-center gap-20 my-20'>
-                <div className="w-64 sm:w-80 rounded-3xl max-w-none shadow-lg">
+            <div className='flex w-full flex-col lg:flex-row items-center gap-16 lg:gap-20 my-16 lg:my-20'>
+                <div className="relative w-64 sm:w-80 shrink-0 rounded-3xl shadow-lg">
                     <Image src={assets.profiletwo} alt="Muhammad Azan Ali" priority placeholder='blur' width={320} height={400} className="rounded-3xl object-cover outline-1 -outline-offset-1 outline-black/10 dark:outline-white/10" style={{ width: '100%', height: 'auto', aspectRatio: '320/400' }} />
+                    <div
+                        className="pointer-events-none absolute -bottom-6 -right-6 flex h-28 w-28 items-center justify-center rounded-full border border-transparent bg-white shadow-lg ring-1 ring-black/5 dark:bg-[#141417] dark:ring-white/10 sm:-bottom-8 sm:-right-8 sm:h-36 sm:w-36"
+                        aria-hidden="true"
+                    >
+                        <svg
+                            viewBox="0 0 120 120"
+                            className="h-full w-full p-2 text-slate-700 animate-spin [animation-duration:10s] motion-reduce:animate-none dark:text-zinc-200"
+                        >
+                            <defs>
+                                <path
+                                    id="about-badge-circle"
+                                    d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0"
+                                />
+                            </defs>
+                            <text
+                                className="fill-current text-[10.5px] font-semibold uppercase tracking-[0.22em]"
+                            >
+                                <textPath href="#about-badge-circle" startOffset="0%" textLength="272">
+                                    FULL STACK WEB DEVELOPER •&#160;
+                                </textPath>
+                            </text>
+                        </svg>
+                        <svg
+                            className="absolute h-7 w-7 text-blue-600 dark:text-blue-400"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="2"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                        >
+                            <polyline points="16 18 22 12 16 6" vectorEffect="non-scaling-stroke" />
+                            <polyline points="8 6 2 12 8 18" vectorEffect="non-scaling-stroke" />
+                        </svg>
+                    </div>
                 </div>
                 <div className='flex-1'>
                     <p className='mb-10 max-w-xl text-slate-600 dark:text-zinc-300 leading-relaxed'>

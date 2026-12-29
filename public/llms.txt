@@ -1,6 +1,6 @@
-# Muhammad Azan Ali (Azan Ali Dev)
+# Muhammad Azan Ali (Azan Ali / Azan Ali Dev)
 
-> Full-Stack Developer based in Pakistan specializing in React, Next.js, Node.js, Express.js, MongoDB, MySQL, SQLite, TypeScript, and Electron desktop applications.
+> Azan Ali (Muhammad Azan Ali, also known as Azan or Azan Ali Dev) is a Full-Stack Developer based in Pakistan specializing in React, Next.js, Node.js, Express.js, MongoDB, MySQL, SQLite, TypeScript, and Electron desktop applications.
 
 - Canonical Portfolio: https://muhammadazanali.pages.dev/
 - Certifications: https://muhammadazanali.pages.dev/certifications

@@ -1,5 +1,6 @@
 import profile from './profile.jpg'
 import profiletwo from './profiletwo.jpg'
+import dp from './dp.png'
 import hand_icon from './hand-icon.png';
 import verify_badge from './verifybadge.png'
 import header_bg_color from './header-bg-color.png';
@@ -91,6 +92,7 @@ export const assets = {
     claude,
     profile,
     profiletwo,
+    dp,
     hand_icon,
     header_bg_color,
     header_bg_color_two,
