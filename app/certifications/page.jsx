@@ -15,7 +15,7 @@ export const metadata = {
     description: "Explore the professional certifications and credentials of Muhammad Azan Ali.",
     url: `${cleanSiteUrl}/certifications`,
     type: "website",
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Muhammad Azan Ali Certifications" }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Muhammad Azan Ali Certifications" }],
   },
   twitter: {
     card: "summary_large_image",

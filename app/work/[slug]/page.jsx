@@ -26,7 +26,7 @@ export async function generateMetadata({ params }) {
       type: "article",
       images: [
         {
-          url: "/opengraph-image",
+          url: "/og-image.png",
           width: 1200,
           height: 630,
           alt: project.title,

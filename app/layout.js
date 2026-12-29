@@ -16,7 +16,7 @@ export const metadata = {
     template: "%s | Muhammad Azan Ali (Azan Ali Dev)",
   },
   description:
-    "Official portfolio of Muhammad Azan Ali (Azan Ali Dev) — Full-Stack Developer in Pakistan building React, Next.js, Node.js, MongoDB, and Electron desktop applications.",
+    "Muhammad Azan Ali (Azan Ali Dev) — Full-Stack Developer in Pakistan building React, Next.js, Node.js, MongoDB, and Electron apps.",
   applicationName: "Muhammad Azan Ali Portfolio",
   keywords: [
     "Azan Ali Dev",
@@ -45,15 +45,15 @@ export const metadata = {
     siteName: "Muhammad Azan Ali — Azan Ali Dev",
     title: "Muhammad Azan Ali (Azan Ali Dev) | Full-Stack Developer",
     description:
-      "Portfolio of Muhammad Azan Ali (Azan Ali Dev): production web apps, backend APIs, and offline desktop software built with React, Next.js, Node.js, and Electron.",
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, type: "image/png", alt: "Muhammad Azan Ali (Azan Ali Dev) — Full-Stack Developer Portfolio" }],
+      "Azan Ali Dev: Full-Stack Developer in Pakistan building React, Next.js, Node.js, and Electron desktop apps.",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, type: "image/png", alt: "Muhammad Azan Ali (Azan Ali Dev) — Full-Stack Developer Portfolio" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Muhammad Azan Ali (Azan Ali Dev) | Full-Stack Developer",
     description:
-      "Full-Stack Developer in Pakistan building scalable React, Next.js, Node.js, and Electron applications.",
-    images: ["/opengraph-image"],
+      "Azan Ali Dev: Full-Stack Developer in Pakistan building React, Next.js, Node.js, and Electron apps.",
+    images: ["/og-image.png"],
   },
   robots: {
     index: true,
@@ -84,7 +84,7 @@ export default function RootLayout({ children }) {
     alternateName: ["Azan Ali", "Azan Ali Dev", "azan ali dev", "Azan Dev"],
     url: siteUrl,
     email: "mailto:work.azan.dev@gmail.com",
-    image: `${siteUrl}/opengraph-image`,
+    image: `${siteUrl}/og-image.png`,
     sameAs: [
       "https://github.com/Azan-Aly",
       "https://www.linkedin.com/in/azanaly/",
