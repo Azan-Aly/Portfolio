@@ -19,7 +19,21 @@ const Footer = () => {
 
             <hr className='border-slate-200 dark:border-slate-800' />
             <div className='flex flex-col md:flex-row justify-between items-center my-8 gap-4'>
-                <p className='text-sm sm:text-base text-center text-slate-600 dark:text-zinc-400'>© 2026 Muhammad Azan Ali. All rights reserved.</p>
+                <div className='text-center md:text-left'>
+                    <p className='text-sm sm:text-base text-slate-600 dark:text-zinc-400'>© {new Date().getFullYear()} Muhammad Azan Ali. All rights reserved.</p>
+                    <p className='mt-1 text-xs text-slate-500 dark:text-zinc-400'>
+                        Some Tech icons via{' '}
+                        <a
+                            href='https://iconscout.com/contributors/tomsdesign'
+                            target='_blank'
+                            rel='noopener noreferrer'
+                            className='underline underline-offset-2 hover:text-slate-800 dark:hover:text-zinc-200'
+                        >
+                        Tom Design Iconscout
+                        </a>
+                        .
+                    </p>
+                </div>
 
                 {/* svgs */}
                 <div className='flex items-center justify-center gap-5'>
