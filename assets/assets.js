@@ -5,8 +5,6 @@ import hand_icon from './hand-icon.png';
 import verify_badge from './verifybadge.png'
 import header_bg_color from './header-bg-color.png';
 import header_bg_color_two from './header-bg-color-two.png';
-import backend from './backend.png';
-import frontend from './frontend.png';
 import circularText from "./circular-text.png";
 import html from "./html.png";
 import css from "./css.png";
@@ -33,21 +31,18 @@ import antigravity from "./antigravity.png"
 import chatgpt from "./chatgpt.png";
 import gemini from "./gemini.png";
 import claude from "./claude.png";
-import resultone from "./result-checker-1.png";
-import resulttwo from "./result-checker-2.png";
-import resultthree from "./result-checker-3.png";
-import resultfour from "./result-checker-4.png";
-import resultfive from "./result-checker-5.png";
+import result from "./result.png";
+import resulttwo from "./resulttwo.png";
+import resultthree from "./resultthree.png";
 import musicone from "./music.png";
 import musictwo from "./musictwo.png";
 import musicthree from "./musicthree.png";
 import musicfour from "./musicfour.png";
 import musicfive from "./musicfive.png";
+import sniply from "./sniply.png";
 import sniplyone from "./sniplyone.png";
 import sniplytwo from "./sniplytwo.png";
 import sniplythree from "./sniplythree.png";
-import sniplyfour from "./sniplyfour.png";
-import sniplyfive from "./sniplyfive.png";
 import chieftailor from "./chief-tailors-register.png";
 import nodejsCertificate from './nodejs-udemy-certificate-azan.jpg';
 import agenticAiCertificate from './udemy-agenticai-certificate-azan.jpg';
@@ -97,8 +92,6 @@ export const assets = {
     header_bg_color,
     header_bg_color_two,
     verify_badge,
-    backend,
-    frontend,
     circularText,
     moon_icon
 };
@@ -129,8 +122,8 @@ export const workData = [
         techStack: ['JavaScript', 'React', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS', 'JWT Authentication'],
         features: ['URL Shortening', 'Responsive Design', 'Optimized media loading'],
         projectUrl: 'https://sniplyy.vercel.app/',
-        bgImage: sniplyone,
-        screenshots: [sniplyone, sniplytwo, sniplythree, sniplyfour, sniplyfive],
+        bgImage: sniply,
+        screenshots: [sniply, sniplytwo, sniplythree,],
     },
     {
         slug: 'tailor-management',
@@ -164,8 +157,8 @@ export const workData = [
         techStack: ['Next.js'],
         features: ['Resut UI', 'Transcript of Result', 'Positon Holder', 'Analytics of result', 'Mobile-first UI', 'Fast data retrieval'],
         projectUrl: 'https://check-your-result.vercel.app/',
-        bgImage: resultthree,
-        screenshots: [resultone, resulttwo, resultthree, resultfour, resultfive],
+        bgImage: result,
+        screenshots: [resulttwo, resultthree],
     },
     
   
